@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".gamePage">
+
+    <Button
+        android:id="@+id/endGameBTN"
+        android:layout_width="360dp"
+        android:layout_height="90dp"
+        android:layout_marginBottom="8dp"
+        android:text="End"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@+id/gameToMenuBTN"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.49"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/gameRollTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="16dp"
+        android:text="Roll:"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gameScoreTV" />
+
+    <TextView
+        android:id="@+id/dice2TV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="156dp"
+        android:layout_marginEnd="80dp"
+        android:text="1"
+        android:textSize="96sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton9" />
+
+    <Button
+        android:id="@+id/gameToMenuBTN"
+        android:layout_width="360dp"
+        android:layout_height="90dp"
+        android:layout_marginBottom="16dp"
+        android:text="Menu"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/gamebutton10"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="10"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toEndOf="@+id/gamebutton4"
+        app:layout_constraintStart_toStartOf="@+id/gamebutton4"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton4" />
+
+    <Button
+        android:id="@+id/gamebutton11"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="11"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toEndOf="@+id/gamebutton5"
+        app:layout_constraintStart_toStartOf="@+id/gamebutton5"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton5" />
+
+    <Button
+        android:id="@+id/gamebutton9"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="9"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toEndOf="@+id/gamebutton3"
+        app:layout_constraintStart_toStartOf="@+id/gamebutton3"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton3" />
+
+    <Button
+        android:id="@+id/gamebutton8"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="8"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toEndOf="@+id/gamebutton2"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/gamebutton2"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton2" />
+
+    <Button
+        android:id="@+id/gamebutton7"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="7"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toEndOf="@+id/gamebutton1"
+        app:layout_constraintStart_toStartOf="@+id/gamebutton1"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton1" />
+
+    <Button
+        android:id="@+id/gamebutton12"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="12"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toEndOf="@+id/gamebutton6"
+        app:layout_constraintStart_toStartOf="@+id/gamebutton6"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton6" />
+
+    <Button
+        android:id="@+id/gamebutton1"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="1"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/gamebutton2"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="2"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/gamebutton1"
+        app:layout_constraintStart_toEndOf="@+id/gamebutton1"
+        app:layout_constraintTop_toTopOf="@+id/gamebutton1"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/gamebutton3"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="3"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/gamebutton2"
+        app:layout_constraintStart_toEndOf="@+id/gamebutton2"
+        app:layout_constraintTop_toTopOf="@+id/gamebutton2" />
+
+    <Button
+        android:id="@+id/gamebutton4"
+        android:layout_width="51dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="4"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/gamebutton5"
+        app:layout_constraintEnd_toStartOf="@+id/gamebutton5"
+        app:layout_constraintTop_toTopOf="@+id/gamebutton5" />
+
+    <Button
+        android:id="@+id/gamebutton5"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="5"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/gamebutton6"
+        app:layout_constraintEnd_toStartOf="@+id/gamebutton6"
+        app:layout_constraintTop_toTopOf="@+id/gamebutton6" />
+
+    <Button
+        android:id="@+id/gamebutton6"
+        android:layout_width="50dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:includeFontPadding="false"
+        android:paddingLeft="0dp"
+        android:paddingTop="0dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:text="6"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:iconPadding="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/gamebutton1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/gamebutton1" />
+
+    <TextView
+        android:id="@+id/gameScoreTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="24dp"
+        android:text="Score:"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton7" />
+
+    <TextView
+        android:id="@+id/dice1TV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="156dp"
+        android:text="1"
+        android:textSize="96sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gamebutton9" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
